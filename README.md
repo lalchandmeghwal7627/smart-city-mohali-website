@@ -1,110 +1,251 @@
+
 <div align="center">
 
-# 🍵 Two Leaves Tea — Online Tea Store
+<h1>🏙️ Smart City Mohali</h1>
 
-### A colorful tea-shopping experience inspired by the Two Leaves Tea brand.
+<h3>Premium Residential Plots & Real Estate Website</h3>
 
-![Project](https://img.shields.io/badge/Project-Tea%20Storefront-343066?style=for-the-badge)
-![Design](https://img.shields.io/badge/Design-Responsive-F57C2C?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-73BC25?style=for-the-badge)
+<p>A modern and responsive real estate website showcasing residential plots, project highlights, amenities, pricing, and location details in Mohali.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Project-Real%20Estate-164F7D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HTML5-Website-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-Responsive-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-28A745?style=for-the-badge" />
+</p>
 
 </div>
 
 ---
 
-## 🌿 About the Project
+## 📌 About The Project
 
-A modern online tea storefront created to showcase a range of teas, matcha, latte blends, and tea gift collections. The homepage brings together product highlights, customer reviews, tea discovery sections, café partnerships, and stories from the tea community in one welcoming shopping experience.
+**Smart City Mohali** is a modern real estate website designed to showcase premium residential plots and property details in Mohali.
 
-## ✨ Highlights
+The website presents project information, residential plot details, amenities, pricing, location, and contact information through an attractive and user-friendly interface.
 
-- **Promotional hero slider** featuring tea and matcha collections.
-- **Best-selling products** displayed in an interactive product carousel.
-- **Product details** including category, rating, price, image, and description.
-- **Tea discovery section** with search-style input and interest tags.
-- **Customer reviews** presented in colorful testimonial cards.
-- **Tea origins and café partnerships** sections introducing the brand experience.
-- **Latte blends feature** highlighting barista-style drinks.
-- **Tea journal** and editorial content area.
-- **Responsive navigation** with a sticky header and shopping-bag icon.
-- **About section** introducing the people and purpose behind the blends.
+This project is developed using pure HTML5 and CSS3, focusing on clean UI, modern layouts, and responsive design.
+
+---
+
+## ✨ Key Features
+
+<table>
+<tr>
+<td width="50%">
+
+<h3>🏡 Modern Homepage</h3>
+Attractive hero section with project introduction and navigation.
+
+</td>
+<td width="50%">
+
+<h3>📱 Responsive Layout</h3>
+Responsive website layout for different screen sizes.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3>📋 Project Overview</h3>
+Detailed information about residential plots and project highlights.
+
+</td>
+<td width="50%">
+
+<h3>💰 Price List</h3>
+Plot sizes and price inquiry section with unlock-price links.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3>📍 Location & Site Plan</h3>
+Site plan, location maps, and Google Maps integration.
+
+</td>
+<td width="50%">
+
+<h3>🌳 Amenities</h3>
+Community facilities, gardens, walking tracks, and lifestyle features.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3>🖼️ Project Gallery</h3>
+Image gallery showcasing project and construction visuals.
+
+</td>
+<td width="50%">
+
+<h3>📞 Contact Section</h3>
+Site visit inquiry form and contact information.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3>❓ FAQ Section</h3>
+Frequently asked questions using expandable HTML details.
+
+</td>
+<td width="50%">
+
+<h3>🎥 Video Integration</h3>
+Embedded YouTube videos showcasing the project.
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 🖥️ Website Sections
 
-| Section | What it showcases |
-|---|---|
-| Hero | Featured tea collections and promotional messages |
-| Best Sellers | Popular teas, matcha, and latte products |
-| Reviews | Customer feedback and featured products |
-| Our Origins | Brand story and tea sourcing |
-| Discover | Explore tea by mood, taste, and preference |
-| Café Partners | Café and wholesale partner information |
-| Our Lattes | Barista-style latte blends |
-| Tea Journal | Recipes, culture, and tea inspiration |
-| About Us | The people, places, and purpose behind the brand |
+| # | Section | Description |
+|:---:|---|---|
+| 01 | 🏠 Home | Hero banner and project introduction |
+| 02 | ⭐ Why Smart City | Project benefits and key highlights |
+| 03 | 📋 Project Overview | Residential development information |
+| 04 | 🌳 Amenities | Lifestyle facilities and community features |
+| 05 | 💰 Price List | Residential plot sizes and price inquiries |
+| 06 | 🗺️ Site Plan | Project layout and site plan |
+| 07 | 📍 Location | Location map and connectivity |
+| 08 | 🏫 Landmarks | Nearby schools, hospitals, and destinations |
+| 09 | 🌿 Community Amenities | Gardens, walking tracks, and recreational spaces |
+| 10 | ❓ FAQ | Frequently asked questions |
+| 11 | 🖼️ Gallery | Project images and construction visuals |
+| 12 | 🏦 Home Loan Facility | Banking and home loan information |
+| 13 | 🎥 Project Videos | Embedded project videos |
+| 14 | 📞 Contact | Site visit and inquiry information |
+
+---
+
+## 🛠️ Technologies Used
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+</div>
+
+- **HTML5** – Website structure and content.
+- **CSS3** – Styling, layouts, animations, and responsive design.
+
+---
 
 ## 📁 Project Structure
 
+<details>
+<summary><b>📂 View Complete Folder Structure</b></summary>
+
 ```text
-6 Assignment/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── Backgrou.jsx
-│   │   ├── BottomHeader.jsx
-│   │   ├── Footer.jsx
-│   │   └── TopHeader.jsx
-│   ├── pages/
-│   │   └── Home/
-│   │       ├── AboutSection.jsx
-│   │       ├── BestSellers.jsx
-│   │       ├── CafePartners.jsx
-│   │       ├── DiscoverSection.jsx
-│   │       ├── Hero.jsx
-│   │       ├── Home.jsx
-│   │       ├── Journal.jsx
-│   │       ├── JournalSlider.jsx
-│   │       ├── OurLattes.jsx
-│   │       ├── OurOrigins.jsx
-│   │       ├── ProductCard.jsx
-│   │       ├── ProductSlider.jsx
-│   │       └── Testimonials.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
+smart-city-mohali-website/
+│
+├── images/
+│   ├── amenities3.png
+│   ├── Amphitheatre.png
+│   ├── arrow.png
+│   ├── book.png
+│   ├── butterfly.png
+│   ├── ciry.jpg
+│   ├── city.png
+│   ├── foliage.png
+│   ├── Lawns.png
+│   ├── management2.png
+│   ├── mapRoad.png
+│   ├── plot1.png
+│   ├── road.png
+│   ├── roadMap.png
+│   ├── rupee4.png
+│   ├── siteVisitSlide.jpg
+│   ├── table.png
+│   ├── Track.png
+│   ├── train.png
+│   ├── tree.png
+│   ├── treeFaq.png
+│   └── treenSun.png
+│
 ├── index.html
-├── package.json
-└── vite.config.js
+├── style.css
+└── README.md
 ```
 
-## 🚀 Run Locally
+</details>
 
-1. Clone this repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Open the project folder:
-   ```bash
-   cd "6 Assignment"
-   ```
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
+---
 
-## 📌 Project Note
+## 🚀 Getting Started
 
-This project focuses on the storefront homepage and its visual shopping experience. Product and navigation elements shown in the interface are presentation elements; checkout, account management, and backend order processing are not included in this project.
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd smart-city-mohali-website
+```
+
+### 3. Open the Website
+
+Open `index.html` directly in your browser.
+
+You can also use the **Live Server** extension in VS Code for local development.
+
+---
+
+## 📱 Responsive Design
+
+The website includes responsive CSS layouts and media queries for different screen sizes.
+
+- Desktop screens
+- Tablets
+- Mobile devices
+
+---
+
+## 📌 Project Information
+
+| Property | Details |
+|---|---|
+| Project Name | Smart City Mohali |
+| Category | Real Estate Website |
+| Frontend | HTML5, CSS3 |
+| Architecture | Static Frontend Website |
+| Design | Modern & Responsive |
+| Status | Completed |
+
+---
+
+## ⚠️ Project Note
+
+This project focuses on the frontend presentation of a real estate website. It showcases property information, pricing inquiries, amenities, location details, and contact sections.
+
+It does not include a backend database, user authentication, or server-side property management system.
 
 ---
 
 <div align="center">
 
-**Made with ☕ and a love for tea.**
+<h2>🏙️ Smart City Mohali</h2>
+
+**Designed & Developed with ❤️**
+
+<p>
+  <img src="https://img.shields.io/badge/Made%20With-HTML5%20%26%20CSS3-164F7D?style=for-the-badge" />
+</p>
+
+⭐ If you like this project, consider giving it a star!
 
 </div>
-
